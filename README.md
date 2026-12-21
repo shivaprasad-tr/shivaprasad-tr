@@ -20,12 +20,12 @@ I enjoy solving engineering problems across hardware and software, building reli
 **Working Student — ADAS / Vehicle Functions and Software Validation**
 
 - ADAS software test execution and validation.
-- Setup and configuration of simulation-based test benches.
+- Setup and configuration of simulation-based test benches for i3,i3max and i4 car lines.
 - Vehicle software validation and continuous testing.
 - Work with NVIDIA DRIVE Orin-based environments.
 - Python-based test logging and reporting automation.
-- Vehicle variant coding and software flashing.
-- Automotive communication using CAN, Ethernet and LIN.
+- Vehicle variant coding and software flashing for CIVICS.
+- Automotive communication using CAN, Ethernet and LIN for Security ( ISO 26262 ).
 
 ### Bosch Global Software Technologies
 **Associate Software Engineer — Automotive ECU Validation**
@@ -88,7 +88,7 @@ I enjoy solving engineering problems across hardware and software, building reli
 
 **M.Sc. Information Technology**  
 University of Stuttgart, Germany  
-Expected graduation: July 2027
+Expected graduation: June 2027
 
 **B.E. Electronics and Communication Engineering**  
 Visvesvaraya Technological University, India
@@ -128,4 +128,4 @@ All public work will be original or shared with permission. Employer-confidentia
 
 💻 GitHub: [shivaprasad-tr](https://github.com/shivaprasad-tr)
 
-**Open to full-time engineering opportunities from 2027** in automotive, embedded systems, ADAS, ECU validation, system testing and related fields.
+**Open to full-time engineering opportunities from  July 2027** in automotive, embedded systems, ADAS, ECU validation, system testing and related fields.
